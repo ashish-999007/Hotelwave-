@@ -1,0 +1,4 @@
+G001,Rahul Sharma,9876543210,rahul@gmail.com,AADHAR
+G002,Priya Nair,9845012345,priya@gmail.com,PASSPORT
+G003,Arun Menon,9123456780,arun@gmail.com,DRIVING LICENSE
+G004,Sneha Iyer,9900112233,sneha@gmail.com,AADHAR

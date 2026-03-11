@@ -1,0 +1,4 @@
+R01,1234,Admin: Full access to all features and settings
+R02,2345,Manager: View all data, manage bookings and payments
+R03,3456,Receptionist: Manage guests, bookings, and payments
+R04,4567,Housekeeping: View and update room and service request status
